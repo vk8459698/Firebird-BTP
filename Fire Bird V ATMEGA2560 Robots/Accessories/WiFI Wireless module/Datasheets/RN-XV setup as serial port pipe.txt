@@ -1,0 +1,73 @@
+Perform factory reset and firmware upgrade on both the modules
+
+1. Setup one RN-XV in Soft AP mode as follows...
+
+Reference : rn-wiflycr-ug-v1.2r.pdf page 46
+
+set u b 115200		// set baud rate to 115200 for compatibility with Fire Bird. Re-connect terminal with new baud rate
+set w j 7		// set join policy to 7 for setting module as soft AP
+set w c 2		// set channel to 2 (or any other number of your choice between 1-13)
+set w s FB5Omni		// Set of the AP mode module
+set ip dhcp 4		// Enable DHCP server
+set i a 10.0.0.1	// Specify the IP address
+set i n 255.255.255.0	// Specify the subnet mask
+set i g 10.0.0.1	// Specify the gateway
+set w linkmon 0		// set linkmon to 0. This will avoid auto disconnect on no activity on serial port
+// Idle Timer Closes TCP Connection after Preset # of Seconds of No Activity (No Tx or Rx) on the TCP Link. Set this to 0
+set com idle 0
+set sys printlvl 0	// disable all status output from UART
+// disable TCP port open, close and remote open messages such as *OPEN* , *CLOS* and *HELLO*
+set comm close 0
+set comm open 0
+set comm remote 0
+save			// Store settings
+reboot			// Reboot the module in AP mode
+
+
+After rebooting, the module is in AP mode with the custom settings shown above
+(SSID, channel, IP address, netmask, and gateway).
+
+*Reboot*<0>wifly-EZX Ver 4.00.1, Apr 19 2013 11:47:16 on RN-171
+MAC Addr=00:06:66:80:fe:cb
+*READY*
+AP mode as FB5Omni on chan 2
+Listen on 2000
+DCHP Server Init
+
+
+2. Setup another RN-XV to connect as tcp client. 
+
+
+
+set u b 115200		// set baud rate to 115200 for compatibility with Fire Bird. Re-connect terminal with new baud rate
+set w s FB5Omni		// Set ssid to ssid of the AP mode module
+set w c 2		// set channel to 2 (should be same as RN-XV in soft AP mode)
+set w j 1		// set join policy to auto join
+set w linkmon 0		// set linkmon to 0. This will avoid auto disconnect on no activity on serial port
+// The module can automatically open a TCP connection to the remote host on powerup or when waking from sleep.
+set sys auto 1		// Attempts to open TCP connection immediately once only
+// Auto-Connect Requires Module to Store Remote Host’s IP Address & Port #
+set ip host 10.0.0.1	// same ip as that of module in AP mode
+set ip remote 2000	// same port as that of module in AP mode
+// Idle Timer Closes TCP Connection after Preset # of Seconds of No Activity (No Tx or Rx) on the TCP Link. Set this to 0
+set com idle 0
+set sys printlvl 0	// disable all status output from UART
+// disable TCP port open, close and remote open messages such as *OPEN* , *CLOS* and *HELLO*
+set comm close 0
+set comm open 0
+set comm remote 0
+save			// Store settings
+reboot			// Reboot the module in AP mode
+
+
+
+The tcp client module should be turned on after the module set up as Soft AP tcp server. This is not necessary but usually resultls in less hassle in connection.
+
+
+
+
+
+
+
+
+

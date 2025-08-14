@@ -1,0 +1,1313 @@
+
+Sensor_Switching.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .data         00000000  00800200  00800200  000009f4  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  1 .text         000009a0  00000000  00000000  00000054  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .comment      00000030  00000000  00000000  000009f4  2**0
+                  CONTENTS, READONLY
+  3 .note.gnu.avr.deviceinfo 00000040  00000000  00000000  00000a24  2**2
+                  CONTENTS, READONLY
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	71 c0       	rjmp	.+226    	; 0xe4 <__ctors_end>
+   2:	00 00       	nop
+   4:	79 c0       	rjmp	.+242    	; 0xf8 <__bad_interrupt>
+   6:	00 00       	nop
+   8:	77 c0       	rjmp	.+238    	; 0xf8 <__bad_interrupt>
+   a:	00 00       	nop
+   c:	75 c0       	rjmp	.+234    	; 0xf8 <__bad_interrupt>
+   e:	00 00       	nop
+  10:	73 c0       	rjmp	.+230    	; 0xf8 <__bad_interrupt>
+  12:	00 00       	nop
+  14:	71 c0       	rjmp	.+226    	; 0xf8 <__bad_interrupt>
+  16:	00 00       	nop
+  18:	6f c0       	rjmp	.+222    	; 0xf8 <__bad_interrupt>
+  1a:	00 00       	nop
+  1c:	6d c0       	rjmp	.+218    	; 0xf8 <__bad_interrupt>
+  1e:	00 00       	nop
+  20:	6b c0       	rjmp	.+214    	; 0xf8 <__bad_interrupt>
+  22:	00 00       	nop
+  24:	69 c0       	rjmp	.+210    	; 0xf8 <__bad_interrupt>
+  26:	00 00       	nop
+  28:	67 c0       	rjmp	.+206    	; 0xf8 <__bad_interrupt>
+  2a:	00 00       	nop
+  2c:	65 c0       	rjmp	.+202    	; 0xf8 <__bad_interrupt>
+  2e:	00 00       	nop
+  30:	63 c0       	rjmp	.+198    	; 0xf8 <__bad_interrupt>
+  32:	00 00       	nop
+  34:	61 c0       	rjmp	.+194    	; 0xf8 <__bad_interrupt>
+  36:	00 00       	nop
+  38:	5f c0       	rjmp	.+190    	; 0xf8 <__bad_interrupt>
+  3a:	00 00       	nop
+  3c:	5d c0       	rjmp	.+186    	; 0xf8 <__bad_interrupt>
+  3e:	00 00       	nop
+  40:	5b c0       	rjmp	.+182    	; 0xf8 <__bad_interrupt>
+  42:	00 00       	nop
+  44:	59 c0       	rjmp	.+178    	; 0xf8 <__bad_interrupt>
+  46:	00 00       	nop
+  48:	57 c0       	rjmp	.+174    	; 0xf8 <__bad_interrupt>
+  4a:	00 00       	nop
+  4c:	55 c0       	rjmp	.+170    	; 0xf8 <__bad_interrupt>
+  4e:	00 00       	nop
+  50:	53 c0       	rjmp	.+166    	; 0xf8 <__bad_interrupt>
+  52:	00 00       	nop
+  54:	51 c0       	rjmp	.+162    	; 0xf8 <__bad_interrupt>
+  56:	00 00       	nop
+  58:	4f c0       	rjmp	.+158    	; 0xf8 <__bad_interrupt>
+  5a:	00 00       	nop
+  5c:	4d c0       	rjmp	.+154    	; 0xf8 <__bad_interrupt>
+  5e:	00 00       	nop
+  60:	4b c0       	rjmp	.+150    	; 0xf8 <__bad_interrupt>
+  62:	00 00       	nop
+  64:	49 c0       	rjmp	.+146    	; 0xf8 <__bad_interrupt>
+  66:	00 00       	nop
+  68:	47 c0       	rjmp	.+142    	; 0xf8 <__bad_interrupt>
+  6a:	00 00       	nop
+  6c:	45 c0       	rjmp	.+138    	; 0xf8 <__bad_interrupt>
+  6e:	00 00       	nop
+  70:	43 c0       	rjmp	.+134    	; 0xf8 <__bad_interrupt>
+  72:	00 00       	nop
+  74:	41 c0       	rjmp	.+130    	; 0xf8 <__bad_interrupt>
+  76:	00 00       	nop
+  78:	3f c0       	rjmp	.+126    	; 0xf8 <__bad_interrupt>
+  7a:	00 00       	nop
+  7c:	3d c0       	rjmp	.+122    	; 0xf8 <__bad_interrupt>
+  7e:	00 00       	nop
+  80:	3b c0       	rjmp	.+118    	; 0xf8 <__bad_interrupt>
+  82:	00 00       	nop
+  84:	39 c0       	rjmp	.+114    	; 0xf8 <__bad_interrupt>
+  86:	00 00       	nop
+  88:	37 c0       	rjmp	.+110    	; 0xf8 <__bad_interrupt>
+  8a:	00 00       	nop
+  8c:	35 c0       	rjmp	.+106    	; 0xf8 <__bad_interrupt>
+  8e:	00 00       	nop
+  90:	33 c0       	rjmp	.+102    	; 0xf8 <__bad_interrupt>
+  92:	00 00       	nop
+  94:	31 c0       	rjmp	.+98     	; 0xf8 <__bad_interrupt>
+  96:	00 00       	nop
+  98:	2f c0       	rjmp	.+94     	; 0xf8 <__bad_interrupt>
+  9a:	00 00       	nop
+  9c:	2d c0       	rjmp	.+90     	; 0xf8 <__bad_interrupt>
+  9e:	00 00       	nop
+  a0:	2b c0       	rjmp	.+86     	; 0xf8 <__bad_interrupt>
+  a2:	00 00       	nop
+  a4:	29 c0       	rjmp	.+82     	; 0xf8 <__bad_interrupt>
+  a6:	00 00       	nop
+  a8:	27 c0       	rjmp	.+78     	; 0xf8 <__bad_interrupt>
+  aa:	00 00       	nop
+  ac:	25 c0       	rjmp	.+74     	; 0xf8 <__bad_interrupt>
+  ae:	00 00       	nop
+  b0:	23 c0       	rjmp	.+70     	; 0xf8 <__bad_interrupt>
+  b2:	00 00       	nop
+  b4:	21 c0       	rjmp	.+66     	; 0xf8 <__bad_interrupt>
+  b6:	00 00       	nop
+  b8:	1f c0       	rjmp	.+62     	; 0xf8 <__bad_interrupt>
+  ba:	00 00       	nop
+  bc:	1d c0       	rjmp	.+58     	; 0xf8 <__bad_interrupt>
+  be:	00 00       	nop
+  c0:	1b c0       	rjmp	.+54     	; 0xf8 <__bad_interrupt>
+  c2:	00 00       	nop
+  c4:	19 c0       	rjmp	.+50     	; 0xf8 <__bad_interrupt>
+  c6:	00 00       	nop
+  c8:	17 c0       	rjmp	.+46     	; 0xf8 <__bad_interrupt>
+  ca:	00 00       	nop
+  cc:	15 c0       	rjmp	.+42     	; 0xf8 <__bad_interrupt>
+  ce:	00 00       	nop
+  d0:	13 c0       	rjmp	.+38     	; 0xf8 <__bad_interrupt>
+  d2:	00 00       	nop
+  d4:	11 c0       	rjmp	.+34     	; 0xf8 <__bad_interrupt>
+  d6:	00 00       	nop
+  d8:	0f c0       	rjmp	.+30     	; 0xf8 <__bad_interrupt>
+  da:	00 00       	nop
+  dc:	0d c0       	rjmp	.+26     	; 0xf8 <__bad_interrupt>
+  de:	00 00       	nop
+  e0:	0b c0       	rjmp	.+22     	; 0xf8 <__bad_interrupt>
+	...
+
+000000e4 <__ctors_end>:
+  e4:	11 24       	eor	r1, r1
+  e6:	1f be       	out	0x3f, r1	; 63
+  e8:	cf ef       	ldi	r28, 0xFF	; 255
+  ea:	d1 e2       	ldi	r29, 0x21	; 33
+  ec:	de bf       	out	0x3e, r29	; 62
+  ee:	cd bf       	out	0x3d, r28	; 61
+  f0:	00 e0       	ldi	r16, 0x00	; 0
+  f2:	0c bf       	out	0x3c, r16	; 60
+  f4:	d1 d0       	rcall	.+418    	; 0x298 <main>
+  f6:	52 c4       	rjmp	.+2212   	; 0x99c <_exit>
+
+000000f8 <__bad_interrupt>:
+  f8:	83 cf       	rjmp	.-250    	; 0x0 <__vectors>
+
+000000fa <MOSFET_switch_config>:
+  fa:	cf 93       	push	r28
+  fc:	df 93       	push	r29
+  fe:	cd b7       	in	r28, 0x3d	; 61
+ 100:	de b7       	in	r29, 0x3e	; 62
+ 102:	81 e0       	ldi	r24, 0x01	; 1
+ 104:	91 e0       	ldi	r25, 0x01	; 1
+ 106:	21 e0       	ldi	r18, 0x01	; 1
+ 108:	31 e0       	ldi	r19, 0x01	; 1
+ 10a:	f9 01       	movw	r30, r18
+ 10c:	20 81       	ld	r18, Z
+ 10e:	2c 60       	ori	r18, 0x0C	; 12
+ 110:	fc 01       	movw	r30, r24
+ 112:	20 83       	st	Z, r18
+ 114:	82 e0       	ldi	r24, 0x02	; 2
+ 116:	91 e0       	ldi	r25, 0x01	; 1
+ 118:	22 e0       	ldi	r18, 0x02	; 2
+ 11a:	31 e0       	ldi	r19, 0x01	; 1
+ 11c:	f9 01       	movw	r30, r18
+ 11e:	20 81       	ld	r18, Z
+ 120:	23 7f       	andi	r18, 0xF3	; 243
+ 122:	fc 01       	movw	r30, r24
+ 124:	20 83       	st	Z, r18
+ 126:	83 e3       	ldi	r24, 0x33	; 51
+ 128:	90 e0       	ldi	r25, 0x00	; 0
+ 12a:	23 e3       	ldi	r18, 0x33	; 51
+ 12c:	30 e0       	ldi	r19, 0x00	; 0
+ 12e:	f9 01       	movw	r30, r18
+ 130:	20 81       	ld	r18, Z
+ 132:	24 60       	ori	r18, 0x04	; 4
+ 134:	fc 01       	movw	r30, r24
+ 136:	20 83       	st	Z, r18
+ 138:	84 e3       	ldi	r24, 0x34	; 52
+ 13a:	90 e0       	ldi	r25, 0x00	; 0
+ 13c:	24 e3       	ldi	r18, 0x34	; 52
+ 13e:	30 e0       	ldi	r19, 0x00	; 0
+ 140:	f9 01       	movw	r30, r18
+ 142:	20 81       	ld	r18, Z
+ 144:	2b 7f       	andi	r18, 0xFB	; 251
+ 146:	fc 01       	movw	r30, r24
+ 148:	20 83       	st	Z, r18
+ 14a:	df 91       	pop	r29
+ 14c:	cf 91       	pop	r28
+ 14e:	08 95       	ret
+
+00000150 <port_init>:
+ 150:	cf 93       	push	r28
+ 152:	df 93       	push	r29
+ 154:	cd b7       	in	r28, 0x3d	; 61
+ 156:	de b7       	in	r29, 0x3e	; 62
+ 158:	d0 df       	rcall	.-96     	; 0xfa <MOSFET_switch_config>
+ 15a:	df 91       	pop	r29
+ 15c:	cf 91       	pop	r28
+ 15e:	08 95       	ret
+
+00000160 <turn_on_sharp234_wl>:
+ 160:	cf 93       	push	r28
+ 162:	df 93       	push	r29
+ 164:	cd b7       	in	r28, 0x3d	; 61
+ 166:	de b7       	in	r29, 0x3e	; 62
+ 168:	84 e3       	ldi	r24, 0x34	; 52
+ 16a:	90 e0       	ldi	r25, 0x00	; 0
+ 16c:	24 e3       	ldi	r18, 0x34	; 52
+ 16e:	30 e0       	ldi	r19, 0x00	; 0
+ 170:	f9 01       	movw	r30, r18
+ 172:	20 81       	ld	r18, Z
+ 174:	2b 7f       	andi	r18, 0xFB	; 251
+ 176:	fc 01       	movw	r30, r24
+ 178:	20 83       	st	Z, r18
+ 17a:	df 91       	pop	r29
+ 17c:	cf 91       	pop	r28
+ 17e:	08 95       	ret
+
+00000180 <turn_off_sharp234_wl>:
+ 180:	cf 93       	push	r28
+ 182:	df 93       	push	r29
+ 184:	cd b7       	in	r28, 0x3d	; 61
+ 186:	de b7       	in	r29, 0x3e	; 62
+ 188:	84 e3       	ldi	r24, 0x34	; 52
+ 18a:	90 e0       	ldi	r25, 0x00	; 0
+ 18c:	24 e3       	ldi	r18, 0x34	; 52
+ 18e:	30 e0       	ldi	r19, 0x00	; 0
+ 190:	f9 01       	movw	r30, r18
+ 192:	20 81       	ld	r18, Z
+ 194:	24 60       	ori	r18, 0x04	; 4
+ 196:	fc 01       	movw	r30, r24
+ 198:	20 83       	st	Z, r18
+ 19a:	df 91       	pop	r29
+ 19c:	cf 91       	pop	r28
+ 19e:	08 95       	ret
+
+000001a0 <turn_on_sharp15>:
+ 1a0:	cf 93       	push	r28
+ 1a2:	df 93       	push	r29
+ 1a4:	cd b7       	in	r28, 0x3d	; 61
+ 1a6:	de b7       	in	r29, 0x3e	; 62
+ 1a8:	82 e0       	ldi	r24, 0x02	; 2
+ 1aa:	91 e0       	ldi	r25, 0x01	; 1
+ 1ac:	22 e0       	ldi	r18, 0x02	; 2
+ 1ae:	31 e0       	ldi	r19, 0x01	; 1
+ 1b0:	f9 01       	movw	r30, r18
+ 1b2:	20 81       	ld	r18, Z
+ 1b4:	2b 7f       	andi	r18, 0xFB	; 251
+ 1b6:	fc 01       	movw	r30, r24
+ 1b8:	20 83       	st	Z, r18
+ 1ba:	df 91       	pop	r29
+ 1bc:	cf 91       	pop	r28
+ 1be:	08 95       	ret
+
+000001c0 <turn_off_sharp15>:
+ 1c0:	cf 93       	push	r28
+ 1c2:	df 93       	push	r29
+ 1c4:	cd b7       	in	r28, 0x3d	; 61
+ 1c6:	de b7       	in	r29, 0x3e	; 62
+ 1c8:	82 e0       	ldi	r24, 0x02	; 2
+ 1ca:	91 e0       	ldi	r25, 0x01	; 1
+ 1cc:	22 e0       	ldi	r18, 0x02	; 2
+ 1ce:	31 e0       	ldi	r19, 0x01	; 1
+ 1d0:	f9 01       	movw	r30, r18
+ 1d2:	20 81       	ld	r18, Z
+ 1d4:	24 60       	ori	r18, 0x04	; 4
+ 1d6:	fc 01       	movw	r30, r24
+ 1d8:	20 83       	st	Z, r18
+ 1da:	df 91       	pop	r29
+ 1dc:	cf 91       	pop	r28
+ 1de:	08 95       	ret
+
+000001e0 <turn_on_ir_proxi_sensors>:
+ 1e0:	cf 93       	push	r28
+ 1e2:	df 93       	push	r29
+ 1e4:	cd b7       	in	r28, 0x3d	; 61
+ 1e6:	de b7       	in	r29, 0x3e	; 62
+ 1e8:	82 e0       	ldi	r24, 0x02	; 2
+ 1ea:	91 e0       	ldi	r25, 0x01	; 1
+ 1ec:	22 e0       	ldi	r18, 0x02	; 2
+ 1ee:	31 e0       	ldi	r19, 0x01	; 1
+ 1f0:	f9 01       	movw	r30, r18
+ 1f2:	20 81       	ld	r18, Z
+ 1f4:	27 7f       	andi	r18, 0xF7	; 247
+ 1f6:	fc 01       	movw	r30, r24
+ 1f8:	20 83       	st	Z, r18
+ 1fa:	df 91       	pop	r29
+ 1fc:	cf 91       	pop	r28
+ 1fe:	08 95       	ret
+
+00000200 <turn_off_ir_proxi_sensors>:
+ 200:	cf 93       	push	r28
+ 202:	df 93       	push	r29
+ 204:	cd b7       	in	r28, 0x3d	; 61
+ 206:	de b7       	in	r29, 0x3e	; 62
+ 208:	82 e0       	ldi	r24, 0x02	; 2
+ 20a:	91 e0       	ldi	r25, 0x01	; 1
+ 20c:	22 e0       	ldi	r18, 0x02	; 2
+ 20e:	31 e0       	ldi	r19, 0x01	; 1
+ 210:	f9 01       	movw	r30, r18
+ 212:	20 81       	ld	r18, Z
+ 214:	28 60       	ori	r18, 0x08	; 8
+ 216:	fc 01       	movw	r30, r24
+ 218:	20 83       	st	Z, r18
+ 21a:	df 91       	pop	r29
+ 21c:	cf 91       	pop	r28
+ 21e:	08 95       	ret
+
+00000220 <turn_on_all_proxy_sensors>:
+ 220:	cf 93       	push	r28
+ 222:	df 93       	push	r29
+ 224:	cd b7       	in	r28, 0x3d	; 61
+ 226:	de b7       	in	r29, 0x3e	; 62
+ 228:	82 e0       	ldi	r24, 0x02	; 2
+ 22a:	91 e0       	ldi	r25, 0x01	; 1
+ 22c:	22 e0       	ldi	r18, 0x02	; 2
+ 22e:	31 e0       	ldi	r19, 0x01	; 1
+ 230:	f9 01       	movw	r30, r18
+ 232:	20 81       	ld	r18, Z
+ 234:	23 7f       	andi	r18, 0xF3	; 243
+ 236:	fc 01       	movw	r30, r24
+ 238:	20 83       	st	Z, r18
+ 23a:	84 e3       	ldi	r24, 0x34	; 52
+ 23c:	90 e0       	ldi	r25, 0x00	; 0
+ 23e:	24 e3       	ldi	r18, 0x34	; 52
+ 240:	30 e0       	ldi	r19, 0x00	; 0
+ 242:	f9 01       	movw	r30, r18
+ 244:	20 81       	ld	r18, Z
+ 246:	2b 7f       	andi	r18, 0xFB	; 251
+ 248:	fc 01       	movw	r30, r24
+ 24a:	20 83       	st	Z, r18
+ 24c:	df 91       	pop	r29
+ 24e:	cf 91       	pop	r28
+ 250:	08 95       	ret
+
+00000252 <turn_off_all_proxy_sensors>:
+ 252:	cf 93       	push	r28
+ 254:	df 93       	push	r29
+ 256:	cd b7       	in	r28, 0x3d	; 61
+ 258:	de b7       	in	r29, 0x3e	; 62
+ 25a:	82 e0       	ldi	r24, 0x02	; 2
+ 25c:	91 e0       	ldi	r25, 0x01	; 1
+ 25e:	22 e0       	ldi	r18, 0x02	; 2
+ 260:	31 e0       	ldi	r19, 0x01	; 1
+ 262:	f9 01       	movw	r30, r18
+ 264:	20 81       	ld	r18, Z
+ 266:	2c 60       	ori	r18, 0x0C	; 12
+ 268:	fc 01       	movw	r30, r24
+ 26a:	20 83       	st	Z, r18
+ 26c:	84 e3       	ldi	r24, 0x34	; 52
+ 26e:	90 e0       	ldi	r25, 0x00	; 0
+ 270:	24 e3       	ldi	r18, 0x34	; 52
+ 272:	30 e0       	ldi	r19, 0x00	; 0
+ 274:	f9 01       	movw	r30, r18
+ 276:	20 81       	ld	r18, Z
+ 278:	24 60       	ori	r18, 0x04	; 4
+ 27a:	fc 01       	movw	r30, r24
+ 27c:	20 83       	st	Z, r18
+ 27e:	df 91       	pop	r29
+ 280:	cf 91       	pop	r28
+ 282:	08 95       	ret
+
+00000284 <init_devices>:
+ 284:	cf 93       	push	r28
+ 286:	df 93       	push	r29
+ 288:	cd b7       	in	r28, 0x3d	; 61
+ 28a:	de b7       	in	r29, 0x3e	; 62
+ 28c:	f8 94       	cli
+ 28e:	60 df       	rcall	.-320    	; 0x150 <port_init>
+ 290:	78 94       	sei
+ 292:	df 91       	pop	r29
+ 294:	cf 91       	pop	r28
+ 296:	08 95       	ret
+
+00000298 <main>:
+ 298:	0f 93       	push	r16
+ 29a:	1f 93       	push	r17
+ 29c:	cf 93       	push	r28
+ 29e:	df 93       	push	r29
+ 2a0:	cd b7       	in	r28, 0x3d	; 61
+ 2a2:	de b7       	in	r29, 0x3e	; 62
+ 2a4:	c6 54       	subi	r28, 0x46	; 70
+ 2a6:	d1 09       	sbc	r29, r1
+ 2a8:	0f b6       	in	r0, 0x3f	; 63
+ 2aa:	f8 94       	cli
+ 2ac:	de bf       	out	0x3e, r29	; 62
+ 2ae:	0f be       	out	0x3f, r0	; 63
+ 2b0:	cd bf       	out	0x3d, r28	; 61
+ 2b2:	e8 df       	rcall	.-48     	; 0x284 <init_devices>
+ 2b4:	ce df       	rcall	.-100    	; 0x252 <turn_off_all_proxy_sensors>
+ 2b6:	80 e0       	ldi	r24, 0x00	; 0
+ 2b8:	90 e8       	ldi	r25, 0x80	; 128
+ 2ba:	ab eb       	ldi	r26, 0xBB	; 187
+ 2bc:	b4 e4       	ldi	r27, 0x44	; 68
+ 2be:	89 83       	std	Y+1, r24	; 0x01
+ 2c0:	9a 83       	std	Y+2, r25	; 0x02
+ 2c2:	ab 83       	std	Y+3, r26	; 0x03
+ 2c4:	bc 83       	std	Y+4, r27	; 0x04
+ 2c6:	26 e6       	ldi	r18, 0x66	; 102
+ 2c8:	36 e6       	ldi	r19, 0x66	; 102
+ 2ca:	46 e6       	ldi	r20, 0x66	; 102
+ 2cc:	55 e4       	ldi	r21, 0x45	; 69
+ 2ce:	69 81       	ldd	r22, Y+1	; 0x01
+ 2d0:	7a 81       	ldd	r23, Y+2	; 0x02
+ 2d2:	8b 81       	ldd	r24, Y+3	; 0x03
+ 2d4:	9c 81       	ldd	r25, Y+4	; 0x04
+ 2d6:	d7 d2       	rcall	.+1454   	; 0x886 <__mulsf3>
+ 2d8:	dc 01       	movw	r26, r24
+ 2da:	cb 01       	movw	r24, r22
+ 2dc:	8d 83       	std	Y+5, r24	; 0x05
+ 2de:	9e 83       	std	Y+6, r25	; 0x06
+ 2e0:	af 83       	std	Y+7, r26	; 0x07
+ 2e2:	b8 87       	std	Y+8, r27	; 0x08
+ 2e4:	20 e0       	ldi	r18, 0x00	; 0
+ 2e6:	30 e0       	ldi	r19, 0x00	; 0
+ 2e8:	40 e8       	ldi	r20, 0x80	; 128
+ 2ea:	5f e3       	ldi	r21, 0x3F	; 63
+ 2ec:	6d 81       	ldd	r22, Y+5	; 0x05
+ 2ee:	7e 81       	ldd	r23, Y+6	; 0x06
+ 2f0:	8f 81       	ldd	r24, Y+7	; 0x07
+ 2f2:	98 85       	ldd	r25, Y+8	; 0x08
+ 2f4:	47 d2       	rcall	.+1166   	; 0x784 <__cmpsf2>
+ 2f6:	88 23       	and	r24, r24
+ 2f8:	2c f4       	brge	.+10     	; 0x304 <main+0x6c>
+ 2fa:	81 e0       	ldi	r24, 0x01	; 1
+ 2fc:	90 e0       	ldi	r25, 0x00	; 0
+ 2fe:	9a 87       	std	Y+10, r25	; 0x0a
+ 300:	89 87       	std	Y+9, r24	; 0x09
+ 302:	3b c0       	rjmp	.+118    	; 0x37a <main+0xe2>
+ 304:	20 e0       	ldi	r18, 0x00	; 0
+ 306:	3f ef       	ldi	r19, 0xFF	; 255
+ 308:	4f e7       	ldi	r20, 0x7F	; 127
+ 30a:	57 e4       	ldi	r21, 0x47	; 71
+ 30c:	6d 81       	ldd	r22, Y+5	; 0x05
+ 30e:	7e 81       	ldd	r23, Y+6	; 0x06
+ 310:	8f 81       	ldd	r24, Y+7	; 0x07
+ 312:	98 85       	ldd	r25, Y+8	; 0x08
+ 314:	b4 d2       	rcall	.+1384   	; 0x87e <__gesf2>
+ 316:	18 16       	cp	r1, r24
+ 318:	3c f5       	brge	.+78     	; 0x368 <main+0xd0>
+ 31a:	20 e0       	ldi	r18, 0x00	; 0
+ 31c:	30 e0       	ldi	r19, 0x00	; 0
+ 31e:	40 e2       	ldi	r20, 0x20	; 32
+ 320:	51 e4       	ldi	r21, 0x41	; 65
+ 322:	69 81       	ldd	r22, Y+1	; 0x01
+ 324:	7a 81       	ldd	r23, Y+2	; 0x02
+ 326:	8b 81       	ldd	r24, Y+3	; 0x03
+ 328:	9c 81       	ldd	r25, Y+4	; 0x04
+ 32a:	ad d2       	rcall	.+1370   	; 0x886 <__mulsf3>
+ 32c:	dc 01       	movw	r26, r24
+ 32e:	cb 01       	movw	r24, r22
+ 330:	bc 01       	movw	r22, r24
+ 332:	cd 01       	movw	r24, r26
+ 334:	2b d2       	rcall	.+1110   	; 0x78c <__fixunssfsi>
+ 336:	dc 01       	movw	r26, r24
+ 338:	cb 01       	movw	r24, r22
+ 33a:	9a 87       	std	Y+10, r25	; 0x0a
+ 33c:	89 87       	std	Y+9, r24	; 0x09
+ 33e:	0f c0       	rjmp	.+30     	; 0x35e <main+0xc6>
+ 340:	80 e7       	ldi	r24, 0x70	; 112
+ 342:	91 e0       	ldi	r25, 0x01	; 1
+ 344:	9c 87       	std	Y+12, r25	; 0x0c
+ 346:	8b 87       	std	Y+11, r24	; 0x0b
+ 348:	8b 85       	ldd	r24, Y+11	; 0x0b
+ 34a:	9c 85       	ldd	r25, Y+12	; 0x0c
+ 34c:	01 97       	sbiw	r24, 0x01	; 1
+ 34e:	f1 f7       	brne	.-4      	; 0x34c <main+0xb4>
+ 350:	9c 87       	std	Y+12, r25	; 0x0c
+ 352:	8b 87       	std	Y+11, r24	; 0x0b
+ 354:	89 85       	ldd	r24, Y+9	; 0x09
+ 356:	9a 85       	ldd	r25, Y+10	; 0x0a
+ 358:	01 97       	sbiw	r24, 0x01	; 1
+ 35a:	9a 87       	std	Y+10, r25	; 0x0a
+ 35c:	89 87       	std	Y+9, r24	; 0x09
+ 35e:	89 85       	ldd	r24, Y+9	; 0x09
+ 360:	9a 85       	ldd	r25, Y+10	; 0x0a
+ 362:	89 2b       	or	r24, r25
+ 364:	69 f7       	brne	.-38     	; 0x340 <main+0xa8>
+ 366:	13 c0       	rjmp	.+38     	; 0x38e <main+0xf6>
+ 368:	6d 81       	ldd	r22, Y+5	; 0x05
+ 36a:	7e 81       	ldd	r23, Y+6	; 0x06
+ 36c:	8f 81       	ldd	r24, Y+7	; 0x07
+ 36e:	98 85       	ldd	r25, Y+8	; 0x08
+ 370:	0d d2       	rcall	.+1050   	; 0x78c <__fixunssfsi>
+ 372:	dc 01       	movw	r26, r24
+ 374:	cb 01       	movw	r24, r22
+ 376:	9a 87       	std	Y+10, r25	; 0x0a
+ 378:	89 87       	std	Y+9, r24	; 0x09
+ 37a:	89 85       	ldd	r24, Y+9	; 0x09
+ 37c:	9a 85       	ldd	r25, Y+10	; 0x0a
+ 37e:	9e 87       	std	Y+14, r25	; 0x0e
+ 380:	8d 87       	std	Y+13, r24	; 0x0d
+ 382:	8d 85       	ldd	r24, Y+13	; 0x0d
+ 384:	9e 85       	ldd	r25, Y+14	; 0x0e
+ 386:	01 97       	sbiw	r24, 0x01	; 1
+ 388:	f1 f7       	brne	.-4      	; 0x386 <main+0xee>
+ 38a:	9e 87       	std	Y+14, r25	; 0x0e
+ 38c:	8d 87       	std	Y+13, r24	; 0x0d
+ 38e:	e8 de       	rcall	.-560    	; 0x160 <turn_on_sharp234_wl>
+ 390:	80 e0       	ldi	r24, 0x00	; 0
+ 392:	90 e8       	ldi	r25, 0x80	; 128
+ 394:	ab eb       	ldi	r26, 0xBB	; 187
+ 396:	b4 e4       	ldi	r27, 0x44	; 68
+ 398:	8f 87       	std	Y+15, r24	; 0x0f
+ 39a:	98 8b       	std	Y+16, r25	; 0x10
+ 39c:	a9 8b       	std	Y+17, r26	; 0x11
+ 39e:	ba 8b       	std	Y+18, r27	; 0x12
+ 3a0:	26 e6       	ldi	r18, 0x66	; 102
+ 3a2:	36 e6       	ldi	r19, 0x66	; 102
+ 3a4:	46 e6       	ldi	r20, 0x66	; 102
+ 3a6:	55 e4       	ldi	r21, 0x45	; 69
+ 3a8:	6f 85       	ldd	r22, Y+15	; 0x0f
+ 3aa:	78 89       	ldd	r23, Y+16	; 0x10
+ 3ac:	89 89       	ldd	r24, Y+17	; 0x11
+ 3ae:	9a 89       	ldd	r25, Y+18	; 0x12
+ 3b0:	6a d2       	rcall	.+1236   	; 0x886 <__mulsf3>
+ 3b2:	dc 01       	movw	r26, r24
+ 3b4:	cb 01       	movw	r24, r22
+ 3b6:	8b 8b       	std	Y+19, r24	; 0x13
+ 3b8:	9c 8b       	std	Y+20, r25	; 0x14
+ 3ba:	ad 8b       	std	Y+21, r26	; 0x15
+ 3bc:	be 8b       	std	Y+22, r27	; 0x16
+ 3be:	20 e0       	ldi	r18, 0x00	; 0
+ 3c0:	30 e0       	ldi	r19, 0x00	; 0
+ 3c2:	40 e8       	ldi	r20, 0x80	; 128
+ 3c4:	5f e3       	ldi	r21, 0x3F	; 63
+ 3c6:	6b 89       	ldd	r22, Y+19	; 0x13
+ 3c8:	7c 89       	ldd	r23, Y+20	; 0x14
+ 3ca:	8d 89       	ldd	r24, Y+21	; 0x15
+ 3cc:	9e 89       	ldd	r25, Y+22	; 0x16
+ 3ce:	da d1       	rcall	.+948    	; 0x784 <__cmpsf2>
+ 3d0:	88 23       	and	r24, r24
+ 3d2:	2c f4       	brge	.+10     	; 0x3de <main+0x146>
+ 3d4:	81 e0       	ldi	r24, 0x01	; 1
+ 3d6:	90 e0       	ldi	r25, 0x00	; 0
+ 3d8:	98 8f       	std	Y+24, r25	; 0x18
+ 3da:	8f 8b       	std	Y+23, r24	; 0x17
+ 3dc:	3b c0       	rjmp	.+118    	; 0x454 <__FUSE_REGION_LENGTH__+0x54>
+ 3de:	20 e0       	ldi	r18, 0x00	; 0
+ 3e0:	3f ef       	ldi	r19, 0xFF	; 255
+ 3e2:	4f e7       	ldi	r20, 0x7F	; 127
+ 3e4:	57 e4       	ldi	r21, 0x47	; 71
+ 3e6:	6b 89       	ldd	r22, Y+19	; 0x13
+ 3e8:	7c 89       	ldd	r23, Y+20	; 0x14
+ 3ea:	8d 89       	ldd	r24, Y+21	; 0x15
+ 3ec:	9e 89       	ldd	r25, Y+22	; 0x16
+ 3ee:	47 d2       	rcall	.+1166   	; 0x87e <__gesf2>
+ 3f0:	18 16       	cp	r1, r24
+ 3f2:	3c f5       	brge	.+78     	; 0x442 <__FUSE_REGION_LENGTH__+0x42>
+ 3f4:	20 e0       	ldi	r18, 0x00	; 0
+ 3f6:	30 e0       	ldi	r19, 0x00	; 0
+ 3f8:	40 e2       	ldi	r20, 0x20	; 32
+ 3fa:	51 e4       	ldi	r21, 0x41	; 65
+ 3fc:	6f 85       	ldd	r22, Y+15	; 0x0f
+ 3fe:	78 89       	ldd	r23, Y+16	; 0x10
+ 400:	89 89       	ldd	r24, Y+17	; 0x11
+ 402:	9a 89       	ldd	r25, Y+18	; 0x12
+ 404:	40 d2       	rcall	.+1152   	; 0x886 <__mulsf3>
+ 406:	dc 01       	movw	r26, r24
+ 408:	cb 01       	movw	r24, r22
+ 40a:	bc 01       	movw	r22, r24
+ 40c:	cd 01       	movw	r24, r26
+ 40e:	be d1       	rcall	.+892    	; 0x78c <__fixunssfsi>
+ 410:	dc 01       	movw	r26, r24
+ 412:	cb 01       	movw	r24, r22
+ 414:	98 8f       	std	Y+24, r25	; 0x18
+ 416:	8f 8b       	std	Y+23, r24	; 0x17
+ 418:	0f c0       	rjmp	.+30     	; 0x438 <__FUSE_REGION_LENGTH__+0x38>
+ 41a:	80 e7       	ldi	r24, 0x70	; 112
+ 41c:	91 e0       	ldi	r25, 0x01	; 1
+ 41e:	9a 8f       	std	Y+26, r25	; 0x1a
+ 420:	89 8f       	std	Y+25, r24	; 0x19
+ 422:	89 8d       	ldd	r24, Y+25	; 0x19
+ 424:	9a 8d       	ldd	r25, Y+26	; 0x1a
+ 426:	01 97       	sbiw	r24, 0x01	; 1
+ 428:	f1 f7       	brne	.-4      	; 0x426 <__FUSE_REGION_LENGTH__+0x26>
+ 42a:	9a 8f       	std	Y+26, r25	; 0x1a
+ 42c:	89 8f       	std	Y+25, r24	; 0x19
+ 42e:	8f 89       	ldd	r24, Y+23	; 0x17
+ 430:	98 8d       	ldd	r25, Y+24	; 0x18
+ 432:	01 97       	sbiw	r24, 0x01	; 1
+ 434:	98 8f       	std	Y+24, r25	; 0x18
+ 436:	8f 8b       	std	Y+23, r24	; 0x17
+ 438:	8f 89       	ldd	r24, Y+23	; 0x17
+ 43a:	98 8d       	ldd	r25, Y+24	; 0x18
+ 43c:	89 2b       	or	r24, r25
+ 43e:	69 f7       	brne	.-38     	; 0x41a <__FUSE_REGION_LENGTH__+0x1a>
+ 440:	13 c0       	rjmp	.+38     	; 0x468 <__FUSE_REGION_LENGTH__+0x68>
+ 442:	6b 89       	ldd	r22, Y+19	; 0x13
+ 444:	7c 89       	ldd	r23, Y+20	; 0x14
+ 446:	8d 89       	ldd	r24, Y+21	; 0x15
+ 448:	9e 89       	ldd	r25, Y+22	; 0x16
+ 44a:	a0 d1       	rcall	.+832    	; 0x78c <__fixunssfsi>
+ 44c:	dc 01       	movw	r26, r24
+ 44e:	cb 01       	movw	r24, r22
+ 450:	98 8f       	std	Y+24, r25	; 0x18
+ 452:	8f 8b       	std	Y+23, r24	; 0x17
+ 454:	8f 89       	ldd	r24, Y+23	; 0x17
+ 456:	98 8d       	ldd	r25, Y+24	; 0x18
+ 458:	9c 8f       	std	Y+28, r25	; 0x1c
+ 45a:	8b 8f       	std	Y+27, r24	; 0x1b
+ 45c:	8b 8d       	ldd	r24, Y+27	; 0x1b
+ 45e:	9c 8d       	ldd	r25, Y+28	; 0x1c
+ 460:	01 97       	sbiw	r24, 0x01	; 1
+ 462:	f1 f7       	brne	.-4      	; 0x460 <__FUSE_REGION_LENGTH__+0x60>
+ 464:	9c 8f       	std	Y+28, r25	; 0x1c
+ 466:	8b 8f       	std	Y+27, r24	; 0x1b
+ 468:	8b de       	rcall	.-746    	; 0x180 <turn_off_sharp234_wl>
+ 46a:	9a de       	rcall	.-716    	; 0x1a0 <turn_on_sharp15>
+ 46c:	80 e0       	ldi	r24, 0x00	; 0
+ 46e:	90 e8       	ldi	r25, 0x80	; 128
+ 470:	ab eb       	ldi	r26, 0xBB	; 187
+ 472:	b4 e4       	ldi	r27, 0x44	; 68
+ 474:	8d 8f       	std	Y+29, r24	; 0x1d
+ 476:	9e 8f       	std	Y+30, r25	; 0x1e
+ 478:	af 8f       	std	Y+31, r26	; 0x1f
+ 47a:	b8 a3       	std	Y+32, r27	; 0x20
+ 47c:	26 e6       	ldi	r18, 0x66	; 102
+ 47e:	36 e6       	ldi	r19, 0x66	; 102
+ 480:	46 e6       	ldi	r20, 0x66	; 102
+ 482:	55 e4       	ldi	r21, 0x45	; 69
+ 484:	6d 8d       	ldd	r22, Y+29	; 0x1d
+ 486:	7e 8d       	ldd	r23, Y+30	; 0x1e
+ 488:	8f 8d       	ldd	r24, Y+31	; 0x1f
+ 48a:	98 a1       	ldd	r25, Y+32	; 0x20
+ 48c:	fc d1       	rcall	.+1016   	; 0x886 <__mulsf3>
+ 48e:	dc 01       	movw	r26, r24
+ 490:	cb 01       	movw	r24, r22
+ 492:	89 a3       	std	Y+33, r24	; 0x21
+ 494:	9a a3       	std	Y+34, r25	; 0x22
+ 496:	ab a3       	std	Y+35, r26	; 0x23
+ 498:	bc a3       	std	Y+36, r27	; 0x24
+ 49a:	20 e0       	ldi	r18, 0x00	; 0
+ 49c:	30 e0       	ldi	r19, 0x00	; 0
+ 49e:	40 e8       	ldi	r20, 0x80	; 128
+ 4a0:	5f e3       	ldi	r21, 0x3F	; 63
+ 4a2:	69 a1       	ldd	r22, Y+33	; 0x21
+ 4a4:	7a a1       	ldd	r23, Y+34	; 0x22
+ 4a6:	8b a1       	ldd	r24, Y+35	; 0x23
+ 4a8:	9c a1       	ldd	r25, Y+36	; 0x24
+ 4aa:	6c d1       	rcall	.+728    	; 0x784 <__cmpsf2>
+ 4ac:	88 23       	and	r24, r24
+ 4ae:	2c f4       	brge	.+10     	; 0x4ba <__FUSE_REGION_LENGTH__+0xba>
+ 4b0:	81 e0       	ldi	r24, 0x01	; 1
+ 4b2:	90 e0       	ldi	r25, 0x00	; 0
+ 4b4:	9e a3       	std	Y+38, r25	; 0x26
+ 4b6:	8d a3       	std	Y+37, r24	; 0x25
+ 4b8:	3b c0       	rjmp	.+118    	; 0x530 <__FUSE_REGION_LENGTH__+0x130>
+ 4ba:	20 e0       	ldi	r18, 0x00	; 0
+ 4bc:	3f ef       	ldi	r19, 0xFF	; 255
+ 4be:	4f e7       	ldi	r20, 0x7F	; 127
+ 4c0:	57 e4       	ldi	r21, 0x47	; 71
+ 4c2:	69 a1       	ldd	r22, Y+33	; 0x21
+ 4c4:	7a a1       	ldd	r23, Y+34	; 0x22
+ 4c6:	8b a1       	ldd	r24, Y+35	; 0x23
+ 4c8:	9c a1       	ldd	r25, Y+36	; 0x24
+ 4ca:	d9 d1       	rcall	.+946    	; 0x87e <__gesf2>
+ 4cc:	18 16       	cp	r1, r24
+ 4ce:	3c f5       	brge	.+78     	; 0x51e <__FUSE_REGION_LENGTH__+0x11e>
+ 4d0:	20 e0       	ldi	r18, 0x00	; 0
+ 4d2:	30 e0       	ldi	r19, 0x00	; 0
+ 4d4:	40 e2       	ldi	r20, 0x20	; 32
+ 4d6:	51 e4       	ldi	r21, 0x41	; 65
+ 4d8:	6d 8d       	ldd	r22, Y+29	; 0x1d
+ 4da:	7e 8d       	ldd	r23, Y+30	; 0x1e
+ 4dc:	8f 8d       	ldd	r24, Y+31	; 0x1f
+ 4de:	98 a1       	ldd	r25, Y+32	; 0x20
+ 4e0:	d2 d1       	rcall	.+932    	; 0x886 <__mulsf3>
+ 4e2:	dc 01       	movw	r26, r24
+ 4e4:	cb 01       	movw	r24, r22
+ 4e6:	bc 01       	movw	r22, r24
+ 4e8:	cd 01       	movw	r24, r26
+ 4ea:	50 d1       	rcall	.+672    	; 0x78c <__fixunssfsi>
+ 4ec:	dc 01       	movw	r26, r24
+ 4ee:	cb 01       	movw	r24, r22
+ 4f0:	9e a3       	std	Y+38, r25	; 0x26
+ 4f2:	8d a3       	std	Y+37, r24	; 0x25
+ 4f4:	0f c0       	rjmp	.+30     	; 0x514 <__FUSE_REGION_LENGTH__+0x114>
+ 4f6:	80 e7       	ldi	r24, 0x70	; 112
+ 4f8:	91 e0       	ldi	r25, 0x01	; 1
+ 4fa:	98 a7       	std	Y+40, r25	; 0x28
+ 4fc:	8f a3       	std	Y+39, r24	; 0x27
+ 4fe:	8f a1       	ldd	r24, Y+39	; 0x27
+ 500:	98 a5       	ldd	r25, Y+40	; 0x28
+ 502:	01 97       	sbiw	r24, 0x01	; 1
+ 504:	f1 f7       	brne	.-4      	; 0x502 <__FUSE_REGION_LENGTH__+0x102>
+ 506:	98 a7       	std	Y+40, r25	; 0x28
+ 508:	8f a3       	std	Y+39, r24	; 0x27
+ 50a:	8d a1       	ldd	r24, Y+37	; 0x25
+ 50c:	9e a1       	ldd	r25, Y+38	; 0x26
+ 50e:	01 97       	sbiw	r24, 0x01	; 1
+ 510:	9e a3       	std	Y+38, r25	; 0x26
+ 512:	8d a3       	std	Y+37, r24	; 0x25
+ 514:	8d a1       	ldd	r24, Y+37	; 0x25
+ 516:	9e a1       	ldd	r25, Y+38	; 0x26
+ 518:	89 2b       	or	r24, r25
+ 51a:	69 f7       	brne	.-38     	; 0x4f6 <__FUSE_REGION_LENGTH__+0xf6>
+ 51c:	13 c0       	rjmp	.+38     	; 0x544 <__FUSE_REGION_LENGTH__+0x144>
+ 51e:	69 a1       	ldd	r22, Y+33	; 0x21
+ 520:	7a a1       	ldd	r23, Y+34	; 0x22
+ 522:	8b a1       	ldd	r24, Y+35	; 0x23
+ 524:	9c a1       	ldd	r25, Y+36	; 0x24
+ 526:	32 d1       	rcall	.+612    	; 0x78c <__fixunssfsi>
+ 528:	dc 01       	movw	r26, r24
+ 52a:	cb 01       	movw	r24, r22
+ 52c:	9e a3       	std	Y+38, r25	; 0x26
+ 52e:	8d a3       	std	Y+37, r24	; 0x25
+ 530:	8d a1       	ldd	r24, Y+37	; 0x25
+ 532:	9e a1       	ldd	r25, Y+38	; 0x26
+ 534:	9a a7       	std	Y+42, r25	; 0x2a
+ 536:	89 a7       	std	Y+41, r24	; 0x29
+ 538:	89 a5       	ldd	r24, Y+41	; 0x29
+ 53a:	9a a5       	ldd	r25, Y+42	; 0x2a
+ 53c:	01 97       	sbiw	r24, 0x01	; 1
+ 53e:	f1 f7       	brne	.-4      	; 0x53c <__FUSE_REGION_LENGTH__+0x13c>
+ 540:	9a a7       	std	Y+42, r25	; 0x2a
+ 542:	89 a7       	std	Y+41, r24	; 0x29
+ 544:	3d de       	rcall	.-902    	; 0x1c0 <turn_off_sharp15>
+ 546:	4c de       	rcall	.-872    	; 0x1e0 <turn_on_ir_proxi_sensors>
+ 548:	80 e0       	ldi	r24, 0x00	; 0
+ 54a:	90 e8       	ldi	r25, 0x80	; 128
+ 54c:	ab eb       	ldi	r26, 0xBB	; 187
+ 54e:	b4 e4       	ldi	r27, 0x44	; 68
+ 550:	8b a7       	std	Y+43, r24	; 0x2b
+ 552:	9c a7       	std	Y+44, r25	; 0x2c
+ 554:	ad a7       	std	Y+45, r26	; 0x2d
+ 556:	be a7       	std	Y+46, r27	; 0x2e
+ 558:	26 e6       	ldi	r18, 0x66	; 102
+ 55a:	36 e6       	ldi	r19, 0x66	; 102
+ 55c:	46 e6       	ldi	r20, 0x66	; 102
+ 55e:	55 e4       	ldi	r21, 0x45	; 69
+ 560:	6b a5       	ldd	r22, Y+43	; 0x2b
+ 562:	7c a5       	ldd	r23, Y+44	; 0x2c
+ 564:	8d a5       	ldd	r24, Y+45	; 0x2d
+ 566:	9e a5       	ldd	r25, Y+46	; 0x2e
+ 568:	8e d1       	rcall	.+796    	; 0x886 <__mulsf3>
+ 56a:	dc 01       	movw	r26, r24
+ 56c:	cb 01       	movw	r24, r22
+ 56e:	8f a7       	std	Y+47, r24	; 0x2f
+ 570:	98 ab       	std	Y+48, r25	; 0x30
+ 572:	a9 ab       	std	Y+49, r26	; 0x31
+ 574:	ba ab       	std	Y+50, r27	; 0x32
+ 576:	20 e0       	ldi	r18, 0x00	; 0
+ 578:	30 e0       	ldi	r19, 0x00	; 0
+ 57a:	40 e8       	ldi	r20, 0x80	; 128
+ 57c:	5f e3       	ldi	r21, 0x3F	; 63
+ 57e:	6f a5       	ldd	r22, Y+47	; 0x2f
+ 580:	78 a9       	ldd	r23, Y+48	; 0x30
+ 582:	89 a9       	ldd	r24, Y+49	; 0x31
+ 584:	9a a9       	ldd	r25, Y+50	; 0x32
+ 586:	fe d0       	rcall	.+508    	; 0x784 <__cmpsf2>
+ 588:	88 23       	and	r24, r24
+ 58a:	2c f4       	brge	.+10     	; 0x596 <__FUSE_REGION_LENGTH__+0x196>
+ 58c:	81 e0       	ldi	r24, 0x01	; 1
+ 58e:	90 e0       	ldi	r25, 0x00	; 0
+ 590:	9c ab       	std	Y+52, r25	; 0x34
+ 592:	8b ab       	std	Y+51, r24	; 0x33
+ 594:	3b c0       	rjmp	.+118    	; 0x60c <__FUSE_REGION_LENGTH__+0x20c>
+ 596:	20 e0       	ldi	r18, 0x00	; 0
+ 598:	3f ef       	ldi	r19, 0xFF	; 255
+ 59a:	4f e7       	ldi	r20, 0x7F	; 127
+ 59c:	57 e4       	ldi	r21, 0x47	; 71
+ 59e:	6f a5       	ldd	r22, Y+47	; 0x2f
+ 5a0:	78 a9       	ldd	r23, Y+48	; 0x30
+ 5a2:	89 a9       	ldd	r24, Y+49	; 0x31
+ 5a4:	9a a9       	ldd	r25, Y+50	; 0x32
+ 5a6:	6b d1       	rcall	.+726    	; 0x87e <__gesf2>
+ 5a8:	18 16       	cp	r1, r24
+ 5aa:	3c f5       	brge	.+78     	; 0x5fa <__FUSE_REGION_LENGTH__+0x1fa>
+ 5ac:	20 e0       	ldi	r18, 0x00	; 0
+ 5ae:	30 e0       	ldi	r19, 0x00	; 0
+ 5b0:	40 e2       	ldi	r20, 0x20	; 32
+ 5b2:	51 e4       	ldi	r21, 0x41	; 65
+ 5b4:	6b a5       	ldd	r22, Y+43	; 0x2b
+ 5b6:	7c a5       	ldd	r23, Y+44	; 0x2c
+ 5b8:	8d a5       	ldd	r24, Y+45	; 0x2d
+ 5ba:	9e a5       	ldd	r25, Y+46	; 0x2e
+ 5bc:	64 d1       	rcall	.+712    	; 0x886 <__mulsf3>
+ 5be:	dc 01       	movw	r26, r24
+ 5c0:	cb 01       	movw	r24, r22
+ 5c2:	bc 01       	movw	r22, r24
+ 5c4:	cd 01       	movw	r24, r26
+ 5c6:	e2 d0       	rcall	.+452    	; 0x78c <__fixunssfsi>
+ 5c8:	dc 01       	movw	r26, r24
+ 5ca:	cb 01       	movw	r24, r22
+ 5cc:	9c ab       	std	Y+52, r25	; 0x34
+ 5ce:	8b ab       	std	Y+51, r24	; 0x33
+ 5d0:	0f c0       	rjmp	.+30     	; 0x5f0 <__FUSE_REGION_LENGTH__+0x1f0>
+ 5d2:	80 e7       	ldi	r24, 0x70	; 112
+ 5d4:	91 e0       	ldi	r25, 0x01	; 1
+ 5d6:	9e ab       	std	Y+54, r25	; 0x36
+ 5d8:	8d ab       	std	Y+53, r24	; 0x35
+ 5da:	8d a9       	ldd	r24, Y+53	; 0x35
+ 5dc:	9e a9       	ldd	r25, Y+54	; 0x36
+ 5de:	01 97       	sbiw	r24, 0x01	; 1
+ 5e0:	f1 f7       	brne	.-4      	; 0x5de <__FUSE_REGION_LENGTH__+0x1de>
+ 5e2:	9e ab       	std	Y+54, r25	; 0x36
+ 5e4:	8d ab       	std	Y+53, r24	; 0x35
+ 5e6:	8b a9       	ldd	r24, Y+51	; 0x33
+ 5e8:	9c a9       	ldd	r25, Y+52	; 0x34
+ 5ea:	01 97       	sbiw	r24, 0x01	; 1
+ 5ec:	9c ab       	std	Y+52, r25	; 0x34
+ 5ee:	8b ab       	std	Y+51, r24	; 0x33
+ 5f0:	8b a9       	ldd	r24, Y+51	; 0x33
+ 5f2:	9c a9       	ldd	r25, Y+52	; 0x34
+ 5f4:	89 2b       	or	r24, r25
+ 5f6:	69 f7       	brne	.-38     	; 0x5d2 <__FUSE_REGION_LENGTH__+0x1d2>
+ 5f8:	13 c0       	rjmp	.+38     	; 0x620 <__FUSE_REGION_LENGTH__+0x220>
+ 5fa:	6f a5       	ldd	r22, Y+47	; 0x2f
+ 5fc:	78 a9       	ldd	r23, Y+48	; 0x30
+ 5fe:	89 a9       	ldd	r24, Y+49	; 0x31
+ 600:	9a a9       	ldd	r25, Y+50	; 0x32
+ 602:	c4 d0       	rcall	.+392    	; 0x78c <__fixunssfsi>
+ 604:	dc 01       	movw	r26, r24
+ 606:	cb 01       	movw	r24, r22
+ 608:	9c ab       	std	Y+52, r25	; 0x34
+ 60a:	8b ab       	std	Y+51, r24	; 0x33
+ 60c:	8b a9       	ldd	r24, Y+51	; 0x33
+ 60e:	9c a9       	ldd	r25, Y+52	; 0x34
+ 610:	98 af       	std	Y+56, r25	; 0x38
+ 612:	8f ab       	std	Y+55, r24	; 0x37
+ 614:	8f a9       	ldd	r24, Y+55	; 0x37
+ 616:	98 ad       	ldd	r25, Y+56	; 0x38
+ 618:	01 97       	sbiw	r24, 0x01	; 1
+ 61a:	f1 f7       	brne	.-4      	; 0x618 <__FUSE_REGION_LENGTH__+0x218>
+ 61c:	98 af       	std	Y+56, r25	; 0x38
+ 61e:	8f ab       	std	Y+55, r24	; 0x37
+ 620:	ef dd       	rcall	.-1058   	; 0x200 <turn_off_ir_proxi_sensors>
+ 622:	80 e0       	ldi	r24, 0x00	; 0
+ 624:	90 e8       	ldi	r25, 0x80	; 128
+ 626:	ab eb       	ldi	r26, 0xBB	; 187
+ 628:	b4 e4       	ldi	r27, 0x44	; 68
+ 62a:	89 af       	std	Y+57, r24	; 0x39
+ 62c:	9a af       	std	Y+58, r25	; 0x3a
+ 62e:	ab af       	std	Y+59, r26	; 0x3b
+ 630:	bc af       	std	Y+60, r27	; 0x3c
+ 632:	26 e6       	ldi	r18, 0x66	; 102
+ 634:	36 e6       	ldi	r19, 0x66	; 102
+ 636:	46 e6       	ldi	r20, 0x66	; 102
+ 638:	55 e4       	ldi	r21, 0x45	; 69
+ 63a:	69 ad       	ldd	r22, Y+57	; 0x39
+ 63c:	7a ad       	ldd	r23, Y+58	; 0x3a
+ 63e:	8b ad       	ldd	r24, Y+59	; 0x3b
+ 640:	9c ad       	ldd	r25, Y+60	; 0x3c
+ 642:	21 d1       	rcall	.+578    	; 0x886 <__mulsf3>
+ 644:	dc 01       	movw	r26, r24
+ 646:	cb 01       	movw	r24, r22
+ 648:	9e 01       	movw	r18, r28
+ 64a:	23 5c       	subi	r18, 0xC3	; 195
+ 64c:	3f 4f       	sbci	r19, 0xFF	; 255
+ 64e:	f9 01       	movw	r30, r18
+ 650:	80 83       	st	Z, r24
+ 652:	91 83       	std	Z+1, r25	; 0x01
+ 654:	a2 83       	std	Z+2, r26	; 0x02
+ 656:	b3 83       	std	Z+3, r27	; 0x03
+ 658:	20 e0       	ldi	r18, 0x00	; 0
+ 65a:	30 e0       	ldi	r19, 0x00	; 0
+ 65c:	40 e8       	ldi	r20, 0x80	; 128
+ 65e:	5f e3       	ldi	r21, 0x3F	; 63
+ 660:	ce 01       	movw	r24, r28
+ 662:	cd 96       	adiw	r24, 0x3d	; 61
+ 664:	fc 01       	movw	r30, r24
+ 666:	60 81       	ld	r22, Z
+ 668:	71 81       	ldd	r23, Z+1	; 0x01
+ 66a:	82 81       	ldd	r24, Z+2	; 0x02
+ 66c:	93 81       	ldd	r25, Z+3	; 0x03
+ 66e:	8a d0       	rcall	.+276    	; 0x784 <__cmpsf2>
+ 670:	88 23       	and	r24, r24
+ 672:	4c f4       	brge	.+18     	; 0x686 <__FUSE_REGION_LENGTH__+0x286>
+ 674:	ce 01       	movw	r24, r28
+ 676:	8f 5b       	subi	r24, 0xBF	; 191
+ 678:	9f 4f       	sbci	r25, 0xFF	; 255
+ 67a:	21 e0       	ldi	r18, 0x01	; 1
+ 67c:	30 e0       	ldi	r19, 0x00	; 0
+ 67e:	fc 01       	movw	r30, r24
+ 680:	31 83       	std	Z+1, r19	; 0x01
+ 682:	20 83       	st	Z, r18
+ 684:	63 c0       	rjmp	.+198    	; 0x74c <__FUSE_REGION_LENGTH__+0x34c>
+ 686:	20 e0       	ldi	r18, 0x00	; 0
+ 688:	3f ef       	ldi	r19, 0xFF	; 255
+ 68a:	4f e7       	ldi	r20, 0x7F	; 127
+ 68c:	57 e4       	ldi	r21, 0x47	; 71
+ 68e:	ce 01       	movw	r24, r28
+ 690:	cd 96       	adiw	r24, 0x3d	; 61
+ 692:	fc 01       	movw	r30, r24
+ 694:	60 81       	ld	r22, Z
+ 696:	71 81       	ldd	r23, Z+1	; 0x01
+ 698:	82 81       	ldd	r24, Z+2	; 0x02
+ 69a:	93 81       	ldd	r25, Z+3	; 0x03
+ 69c:	f0 d0       	rcall	.+480    	; 0x87e <__gesf2>
+ 69e:	18 16       	cp	r1, r24
+ 6a0:	0c f0       	brlt	.+2      	; 0x6a4 <__FUSE_REGION_LENGTH__+0x2a4>
+ 6a2:	44 c0       	rjmp	.+136    	; 0x72c <__FUSE_REGION_LENGTH__+0x32c>
+ 6a4:	20 e0       	ldi	r18, 0x00	; 0
+ 6a6:	30 e0       	ldi	r19, 0x00	; 0
+ 6a8:	40 e2       	ldi	r20, 0x20	; 32
+ 6aa:	51 e4       	ldi	r21, 0x41	; 65
+ 6ac:	69 ad       	ldd	r22, Y+57	; 0x39
+ 6ae:	7a ad       	ldd	r23, Y+58	; 0x3a
+ 6b0:	8b ad       	ldd	r24, Y+59	; 0x3b
+ 6b2:	9c ad       	ldd	r25, Y+60	; 0x3c
+ 6b4:	e8 d0       	rcall	.+464    	; 0x886 <__mulsf3>
+ 6b6:	dc 01       	movw	r26, r24
+ 6b8:	cb 01       	movw	r24, r22
+ 6ba:	8e 01       	movw	r16, r28
+ 6bc:	0f 5b       	subi	r16, 0xBF	; 191
+ 6be:	1f 4f       	sbci	r17, 0xFF	; 255
+ 6c0:	bc 01       	movw	r22, r24
+ 6c2:	cd 01       	movw	r24, r26
+ 6c4:	63 d0       	rcall	.+198    	; 0x78c <__fixunssfsi>
+ 6c6:	dc 01       	movw	r26, r24
+ 6c8:	cb 01       	movw	r24, r22
+ 6ca:	f8 01       	movw	r30, r16
+ 6cc:	91 83       	std	Z+1, r25	; 0x01
+ 6ce:	80 83       	st	Z, r24
+ 6d0:	24 c0       	rjmp	.+72     	; 0x71a <__FUSE_REGION_LENGTH__+0x31a>
+ 6d2:	ce 01       	movw	r24, r28
+ 6d4:	8d 5b       	subi	r24, 0xBD	; 189
+ 6d6:	9f 4f       	sbci	r25, 0xFF	; 255
+ 6d8:	20 e7       	ldi	r18, 0x70	; 112
+ 6da:	31 e0       	ldi	r19, 0x01	; 1
+ 6dc:	fc 01       	movw	r30, r24
+ 6de:	31 83       	std	Z+1, r19	; 0x01
+ 6e0:	20 83       	st	Z, r18
+ 6e2:	ce 01       	movw	r24, r28
+ 6e4:	8d 5b       	subi	r24, 0xBD	; 189
+ 6e6:	9f 4f       	sbci	r25, 0xFF	; 255
+ 6e8:	fc 01       	movw	r30, r24
+ 6ea:	80 81       	ld	r24, Z
+ 6ec:	91 81       	ldd	r25, Z+1	; 0x01
+ 6ee:	01 97       	sbiw	r24, 0x01	; 1
+ 6f0:	f1 f7       	brne	.-4      	; 0x6ee <__FUSE_REGION_LENGTH__+0x2ee>
+ 6f2:	9e 01       	movw	r18, r28
+ 6f4:	2d 5b       	subi	r18, 0xBD	; 189
+ 6f6:	3f 4f       	sbci	r19, 0xFF	; 255
+ 6f8:	f9 01       	movw	r30, r18
+ 6fa:	91 83       	std	Z+1, r25	; 0x01
+ 6fc:	80 83       	st	Z, r24
+ 6fe:	ce 01       	movw	r24, r28
+ 700:	8f 5b       	subi	r24, 0xBF	; 191
+ 702:	9f 4f       	sbci	r25, 0xFF	; 255
+ 704:	9e 01       	movw	r18, r28
+ 706:	2f 5b       	subi	r18, 0xBF	; 191
+ 708:	3f 4f       	sbci	r19, 0xFF	; 255
+ 70a:	f9 01       	movw	r30, r18
+ 70c:	20 81       	ld	r18, Z
+ 70e:	31 81       	ldd	r19, Z+1	; 0x01
+ 710:	21 50       	subi	r18, 0x01	; 1
+ 712:	31 09       	sbc	r19, r1
+ 714:	fc 01       	movw	r30, r24
+ 716:	31 83       	std	Z+1, r19	; 0x01
+ 718:	20 83       	st	Z, r18
+ 71a:	ce 01       	movw	r24, r28
+ 71c:	8f 5b       	subi	r24, 0xBF	; 191
+ 71e:	9f 4f       	sbci	r25, 0xFF	; 255
+ 720:	fc 01       	movw	r30, r24
+ 722:	80 81       	ld	r24, Z
+ 724:	91 81       	ldd	r25, Z+1	; 0x01
+ 726:	89 2b       	or	r24, r25
+ 728:	a1 f6       	brne	.-88     	; 0x6d2 <__FUSE_REGION_LENGTH__+0x2d2>
+ 72a:	2a c0       	rjmp	.+84     	; 0x780 <__FUSE_REGION_LENGTH__+0x380>
+ 72c:	8e 01       	movw	r16, r28
+ 72e:	0f 5b       	subi	r16, 0xBF	; 191
+ 730:	1f 4f       	sbci	r17, 0xFF	; 255
+ 732:	ce 01       	movw	r24, r28
+ 734:	cd 96       	adiw	r24, 0x3d	; 61
+ 736:	fc 01       	movw	r30, r24
+ 738:	60 81       	ld	r22, Z
+ 73a:	71 81       	ldd	r23, Z+1	; 0x01
+ 73c:	82 81       	ldd	r24, Z+2	; 0x02
+ 73e:	93 81       	ldd	r25, Z+3	; 0x03
+ 740:	25 d0       	rcall	.+74     	; 0x78c <__fixunssfsi>
+ 742:	dc 01       	movw	r26, r24
+ 744:	cb 01       	movw	r24, r22
+ 746:	f8 01       	movw	r30, r16
+ 748:	91 83       	std	Z+1, r25	; 0x01
+ 74a:	80 83       	st	Z, r24
+ 74c:	ce 01       	movw	r24, r28
+ 74e:	8b 5b       	subi	r24, 0xBB	; 187
+ 750:	9f 4f       	sbci	r25, 0xFF	; 255
+ 752:	9e 01       	movw	r18, r28
+ 754:	2f 5b       	subi	r18, 0xBF	; 191
+ 756:	3f 4f       	sbci	r19, 0xFF	; 255
+ 758:	f9 01       	movw	r30, r18
+ 75a:	20 81       	ld	r18, Z
+ 75c:	31 81       	ldd	r19, Z+1	; 0x01
+ 75e:	fc 01       	movw	r30, r24
+ 760:	31 83       	std	Z+1, r19	; 0x01
+ 762:	20 83       	st	Z, r18
+ 764:	ce 01       	movw	r24, r28
+ 766:	8b 5b       	subi	r24, 0xBB	; 187
+ 768:	9f 4f       	sbci	r25, 0xFF	; 255
+ 76a:	fc 01       	movw	r30, r24
+ 76c:	80 81       	ld	r24, Z
+ 76e:	91 81       	ldd	r25, Z+1	; 0x01
+ 770:	01 97       	sbiw	r24, 0x01	; 1
+ 772:	f1 f7       	brne	.-4      	; 0x770 <__FUSE_REGION_LENGTH__+0x370>
+ 774:	9e 01       	movw	r18, r28
+ 776:	2b 5b       	subi	r18, 0xBB	; 187
+ 778:	3f 4f       	sbci	r19, 0xFF	; 255
+ 77a:	f9 01       	movw	r30, r18
+ 77c:	91 83       	std	Z+1, r25	; 0x01
+ 77e:	80 83       	st	Z, r24
+ 780:	4f dd       	rcall	.-1378   	; 0x220 <turn_on_all_proxy_sensors>
+ 782:	ff cf       	rjmp	.-2      	; 0x782 <__FUSE_REGION_LENGTH__+0x382>
+
+00000784 <__cmpsf2>:
+ 784:	2f d0       	rcall	.+94     	; 0x7e4 <__fp_cmp>
+ 786:	08 f4       	brcc	.+2      	; 0x78a <__cmpsf2+0x6>
+ 788:	81 e0       	ldi	r24, 0x01	; 1
+ 78a:	08 95       	ret
+
+0000078c <__fixunssfsi>:
+ 78c:	57 d0       	rcall	.+174    	; 0x83c <__fp_splitA>
+ 78e:	88 f0       	brcs	.+34     	; 0x7b2 <__fixunssfsi+0x26>
+ 790:	9f 57       	subi	r25, 0x7F	; 127
+ 792:	90 f0       	brcs	.+36     	; 0x7b8 <__fixunssfsi+0x2c>
+ 794:	b9 2f       	mov	r27, r25
+ 796:	99 27       	eor	r25, r25
+ 798:	b7 51       	subi	r27, 0x17	; 23
+ 79a:	a0 f0       	brcs	.+40     	; 0x7c4 <__fixunssfsi+0x38>
+ 79c:	d1 f0       	breq	.+52     	; 0x7d2 <__fixunssfsi+0x46>
+ 79e:	66 0f       	add	r22, r22
+ 7a0:	77 1f       	adc	r23, r23
+ 7a2:	88 1f       	adc	r24, r24
+ 7a4:	99 1f       	adc	r25, r25
+ 7a6:	1a f0       	brmi	.+6      	; 0x7ae <__fixunssfsi+0x22>
+ 7a8:	ba 95       	dec	r27
+ 7aa:	c9 f7       	brne	.-14     	; 0x79e <__fixunssfsi+0x12>
+ 7ac:	12 c0       	rjmp	.+36     	; 0x7d2 <__fixunssfsi+0x46>
+ 7ae:	b1 30       	cpi	r27, 0x01	; 1
+ 7b0:	81 f0       	breq	.+32     	; 0x7d2 <__fixunssfsi+0x46>
+ 7b2:	5e d0       	rcall	.+188    	; 0x870 <__fp_zero>
+ 7b4:	b1 e0       	ldi	r27, 0x01	; 1
+ 7b6:	08 95       	ret
+ 7b8:	5b c0       	rjmp	.+182    	; 0x870 <__fp_zero>
+ 7ba:	67 2f       	mov	r22, r23
+ 7bc:	78 2f       	mov	r23, r24
+ 7be:	88 27       	eor	r24, r24
+ 7c0:	b8 5f       	subi	r27, 0xF8	; 248
+ 7c2:	39 f0       	breq	.+14     	; 0x7d2 <__fixunssfsi+0x46>
+ 7c4:	b9 3f       	cpi	r27, 0xF9	; 249
+ 7c6:	cc f3       	brlt	.-14     	; 0x7ba <__fixunssfsi+0x2e>
+ 7c8:	86 95       	lsr	r24
+ 7ca:	77 95       	ror	r23
+ 7cc:	67 95       	ror	r22
+ 7ce:	b3 95       	inc	r27
+ 7d0:	d9 f7       	brne	.-10     	; 0x7c8 <__fixunssfsi+0x3c>
+ 7d2:	3e f4       	brtc	.+14     	; 0x7e2 <__fixunssfsi+0x56>
+ 7d4:	90 95       	com	r25
+ 7d6:	80 95       	com	r24
+ 7d8:	70 95       	com	r23
+ 7da:	61 95       	neg	r22
+ 7dc:	7f 4f       	sbci	r23, 0xFF	; 255
+ 7de:	8f 4f       	sbci	r24, 0xFF	; 255
+ 7e0:	9f 4f       	sbci	r25, 0xFF	; 255
+ 7e2:	08 95       	ret
+
+000007e4 <__fp_cmp>:
+ 7e4:	99 0f       	add	r25, r25
+ 7e6:	00 08       	sbc	r0, r0
+ 7e8:	55 0f       	add	r21, r21
+ 7ea:	aa 0b       	sbc	r26, r26
+ 7ec:	e0 e8       	ldi	r30, 0x80	; 128
+ 7ee:	fe ef       	ldi	r31, 0xFE	; 254
+ 7f0:	16 16       	cp	r1, r22
+ 7f2:	17 06       	cpc	r1, r23
+ 7f4:	e8 07       	cpc	r30, r24
+ 7f6:	f9 07       	cpc	r31, r25
+ 7f8:	c0 f0       	brcs	.+48     	; 0x82a <__fp_cmp+0x46>
+ 7fa:	12 16       	cp	r1, r18
+ 7fc:	13 06       	cpc	r1, r19
+ 7fe:	e4 07       	cpc	r30, r20
+ 800:	f5 07       	cpc	r31, r21
+ 802:	98 f0       	brcs	.+38     	; 0x82a <__fp_cmp+0x46>
+ 804:	62 1b       	sub	r22, r18
+ 806:	73 0b       	sbc	r23, r19
+ 808:	84 0b       	sbc	r24, r20
+ 80a:	95 0b       	sbc	r25, r21
+ 80c:	39 f4       	brne	.+14     	; 0x81c <__fp_cmp+0x38>
+ 80e:	0a 26       	eor	r0, r26
+ 810:	61 f0       	breq	.+24     	; 0x82a <__fp_cmp+0x46>
+ 812:	23 2b       	or	r18, r19
+ 814:	24 2b       	or	r18, r20
+ 816:	25 2b       	or	r18, r21
+ 818:	21 f4       	brne	.+8      	; 0x822 <__fp_cmp+0x3e>
+ 81a:	08 95       	ret
+ 81c:	0a 26       	eor	r0, r26
+ 81e:	09 f4       	brne	.+2      	; 0x822 <__fp_cmp+0x3e>
+ 820:	a1 40       	sbci	r26, 0x01	; 1
+ 822:	a6 95       	lsr	r26
+ 824:	8f ef       	ldi	r24, 0xFF	; 255
+ 826:	81 1d       	adc	r24, r1
+ 828:	81 1d       	adc	r24, r1
+ 82a:	08 95       	ret
+
+0000082c <__fp_split3>:
+ 82c:	57 fd       	sbrc	r21, 7
+ 82e:	90 58       	subi	r25, 0x80	; 128
+ 830:	44 0f       	add	r20, r20
+ 832:	55 1f       	adc	r21, r21
+ 834:	59 f0       	breq	.+22     	; 0x84c <__fp_splitA+0x10>
+ 836:	5f 3f       	cpi	r21, 0xFF	; 255
+ 838:	71 f0       	breq	.+28     	; 0x856 <__fp_splitA+0x1a>
+ 83a:	47 95       	ror	r20
+
+0000083c <__fp_splitA>:
+ 83c:	88 0f       	add	r24, r24
+ 83e:	97 fb       	bst	r25, 7
+ 840:	99 1f       	adc	r25, r25
+ 842:	61 f0       	breq	.+24     	; 0x85c <__fp_splitA+0x20>
+ 844:	9f 3f       	cpi	r25, 0xFF	; 255
+ 846:	79 f0       	breq	.+30     	; 0x866 <__fp_splitA+0x2a>
+ 848:	87 95       	ror	r24
+ 84a:	08 95       	ret
+ 84c:	12 16       	cp	r1, r18
+ 84e:	13 06       	cpc	r1, r19
+ 850:	14 06       	cpc	r1, r20
+ 852:	55 1f       	adc	r21, r21
+ 854:	f2 cf       	rjmp	.-28     	; 0x83a <__fp_split3+0xe>
+ 856:	46 95       	lsr	r20
+ 858:	f1 df       	rcall	.-30     	; 0x83c <__fp_splitA>
+ 85a:	08 c0       	rjmp	.+16     	; 0x86c <__fp_splitA+0x30>
+ 85c:	16 16       	cp	r1, r22
+ 85e:	17 06       	cpc	r1, r23
+ 860:	18 06       	cpc	r1, r24
+ 862:	99 1f       	adc	r25, r25
+ 864:	f1 cf       	rjmp	.-30     	; 0x848 <__fp_splitA+0xc>
+ 866:	86 95       	lsr	r24
+ 868:	71 05       	cpc	r23, r1
+ 86a:	61 05       	cpc	r22, r1
+ 86c:	08 94       	sec
+ 86e:	08 95       	ret
+
+00000870 <__fp_zero>:
+ 870:	e8 94       	clt
+
+00000872 <__fp_szero>:
+ 872:	bb 27       	eor	r27, r27
+ 874:	66 27       	eor	r22, r22
+ 876:	77 27       	eor	r23, r23
+ 878:	cb 01       	movw	r24, r22
+ 87a:	97 f9       	bld	r25, 7
+ 87c:	08 95       	ret
+
+0000087e <__gesf2>:
+ 87e:	b2 df       	rcall	.-156    	; 0x7e4 <__fp_cmp>
+ 880:	08 f4       	brcc	.+2      	; 0x884 <__gesf2+0x6>
+ 882:	8f ef       	ldi	r24, 0xFF	; 255
+ 884:	08 95       	ret
+
+00000886 <__mulsf3>:
+ 886:	0b d0       	rcall	.+22     	; 0x89e <__mulsf3x>
+ 888:	78 c0       	rjmp	.+240    	; 0x97a <__fp_round>
+ 88a:	69 d0       	rcall	.+210    	; 0x95e <__fp_pscA>
+ 88c:	28 f0       	brcs	.+10     	; 0x898 <__mulsf3+0x12>
+ 88e:	6e d0       	rcall	.+220    	; 0x96c <__fp_pscB>
+ 890:	18 f0       	brcs	.+6      	; 0x898 <__mulsf3+0x12>
+ 892:	95 23       	and	r25, r21
+ 894:	09 f0       	breq	.+2      	; 0x898 <__mulsf3+0x12>
+ 896:	5a c0       	rjmp	.+180    	; 0x94c <__fp_inf>
+ 898:	5f c0       	rjmp	.+190    	; 0x958 <__fp_nan>
+ 89a:	11 24       	eor	r1, r1
+ 89c:	ea cf       	rjmp	.-44     	; 0x872 <__fp_szero>
+
+0000089e <__mulsf3x>:
+ 89e:	c6 df       	rcall	.-116    	; 0x82c <__fp_split3>
+ 8a0:	a0 f3       	brcs	.-24     	; 0x88a <__mulsf3+0x4>
+
+000008a2 <__mulsf3_pse>:
+ 8a2:	95 9f       	mul	r25, r21
+ 8a4:	d1 f3       	breq	.-12     	; 0x89a <__mulsf3+0x14>
+ 8a6:	95 0f       	add	r25, r21
+ 8a8:	50 e0       	ldi	r21, 0x00	; 0
+ 8aa:	55 1f       	adc	r21, r21
+ 8ac:	62 9f       	mul	r22, r18
+ 8ae:	f0 01       	movw	r30, r0
+ 8b0:	72 9f       	mul	r23, r18
+ 8b2:	bb 27       	eor	r27, r27
+ 8b4:	f0 0d       	add	r31, r0
+ 8b6:	b1 1d       	adc	r27, r1
+ 8b8:	63 9f       	mul	r22, r19
+ 8ba:	aa 27       	eor	r26, r26
+ 8bc:	f0 0d       	add	r31, r0
+ 8be:	b1 1d       	adc	r27, r1
+ 8c0:	aa 1f       	adc	r26, r26
+ 8c2:	64 9f       	mul	r22, r20
+ 8c4:	66 27       	eor	r22, r22
+ 8c6:	b0 0d       	add	r27, r0
+ 8c8:	a1 1d       	adc	r26, r1
+ 8ca:	66 1f       	adc	r22, r22
+ 8cc:	82 9f       	mul	r24, r18
+ 8ce:	22 27       	eor	r18, r18
+ 8d0:	b0 0d       	add	r27, r0
+ 8d2:	a1 1d       	adc	r26, r1
+ 8d4:	62 1f       	adc	r22, r18
+ 8d6:	73 9f       	mul	r23, r19
+ 8d8:	b0 0d       	add	r27, r0
+ 8da:	a1 1d       	adc	r26, r1
+ 8dc:	62 1f       	adc	r22, r18
+ 8de:	83 9f       	mul	r24, r19
+ 8e0:	a0 0d       	add	r26, r0
+ 8e2:	61 1d       	adc	r22, r1
+ 8e4:	22 1f       	adc	r18, r18
+ 8e6:	74 9f       	mul	r23, r20
+ 8e8:	33 27       	eor	r19, r19
+ 8ea:	a0 0d       	add	r26, r0
+ 8ec:	61 1d       	adc	r22, r1
+ 8ee:	23 1f       	adc	r18, r19
+ 8f0:	84 9f       	mul	r24, r20
+ 8f2:	60 0d       	add	r22, r0
+ 8f4:	21 1d       	adc	r18, r1
+ 8f6:	82 2f       	mov	r24, r18
+ 8f8:	76 2f       	mov	r23, r22
+ 8fa:	6a 2f       	mov	r22, r26
+ 8fc:	11 24       	eor	r1, r1
+ 8fe:	9f 57       	subi	r25, 0x7F	; 127
+ 900:	50 40       	sbci	r21, 0x00	; 0
+ 902:	8a f0       	brmi	.+34     	; 0x926 <__mulsf3_pse+0x84>
+ 904:	e1 f0       	breq	.+56     	; 0x93e <__mulsf3_pse+0x9c>
+ 906:	88 23       	and	r24, r24
+ 908:	4a f0       	brmi	.+18     	; 0x91c <__mulsf3_pse+0x7a>
+ 90a:	ee 0f       	add	r30, r30
+ 90c:	ff 1f       	adc	r31, r31
+ 90e:	bb 1f       	adc	r27, r27
+ 910:	66 1f       	adc	r22, r22
+ 912:	77 1f       	adc	r23, r23
+ 914:	88 1f       	adc	r24, r24
+ 916:	91 50       	subi	r25, 0x01	; 1
+ 918:	50 40       	sbci	r21, 0x00	; 0
+ 91a:	a9 f7       	brne	.-22     	; 0x906 <__mulsf3_pse+0x64>
+ 91c:	9e 3f       	cpi	r25, 0xFE	; 254
+ 91e:	51 05       	cpc	r21, r1
+ 920:	70 f0       	brcs	.+28     	; 0x93e <__mulsf3_pse+0x9c>
+ 922:	14 c0       	rjmp	.+40     	; 0x94c <__fp_inf>
+ 924:	a6 cf       	rjmp	.-180    	; 0x872 <__fp_szero>
+ 926:	5f 3f       	cpi	r21, 0xFF	; 255
+ 928:	ec f3       	brlt	.-6      	; 0x924 <__mulsf3_pse+0x82>
+ 92a:	98 3e       	cpi	r25, 0xE8	; 232
+ 92c:	dc f3       	brlt	.-10     	; 0x924 <__mulsf3_pse+0x82>
+ 92e:	86 95       	lsr	r24
+ 930:	77 95       	ror	r23
+ 932:	67 95       	ror	r22
+ 934:	b7 95       	ror	r27
+ 936:	f7 95       	ror	r31
+ 938:	e7 95       	ror	r30
+ 93a:	9f 5f       	subi	r25, 0xFF	; 255
+ 93c:	c1 f7       	brne	.-16     	; 0x92e <__mulsf3_pse+0x8c>
+ 93e:	fe 2b       	or	r31, r30
+ 940:	88 0f       	add	r24, r24
+ 942:	91 1d       	adc	r25, r1
+ 944:	96 95       	lsr	r25
+ 946:	87 95       	ror	r24
+ 948:	97 f9       	bld	r25, 7
+ 94a:	08 95       	ret
+
+0000094c <__fp_inf>:
+ 94c:	97 f9       	bld	r25, 7
+ 94e:	9f 67       	ori	r25, 0x7F	; 127
+ 950:	80 e8       	ldi	r24, 0x80	; 128
+ 952:	70 e0       	ldi	r23, 0x00	; 0
+ 954:	60 e0       	ldi	r22, 0x00	; 0
+ 956:	08 95       	ret
+
+00000958 <__fp_nan>:
+ 958:	9f ef       	ldi	r25, 0xFF	; 255
+ 95a:	80 ec       	ldi	r24, 0xC0	; 192
+ 95c:	08 95       	ret
+
+0000095e <__fp_pscA>:
+ 95e:	00 24       	eor	r0, r0
+ 960:	0a 94       	dec	r0
+ 962:	16 16       	cp	r1, r22
+ 964:	17 06       	cpc	r1, r23
+ 966:	18 06       	cpc	r1, r24
+ 968:	09 06       	cpc	r0, r25
+ 96a:	08 95       	ret
+
+0000096c <__fp_pscB>:
+ 96c:	00 24       	eor	r0, r0
+ 96e:	0a 94       	dec	r0
+ 970:	12 16       	cp	r1, r18
+ 972:	13 06       	cpc	r1, r19
+ 974:	14 06       	cpc	r1, r20
+ 976:	05 06       	cpc	r0, r21
+ 978:	08 95       	ret
+
+0000097a <__fp_round>:
+ 97a:	09 2e       	mov	r0, r25
+ 97c:	03 94       	inc	r0
+ 97e:	00 0c       	add	r0, r0
+ 980:	11 f4       	brne	.+4      	; 0x986 <__fp_round+0xc>
+ 982:	88 23       	and	r24, r24
+ 984:	52 f0       	brmi	.+20     	; 0x99a <__fp_round+0x20>
+ 986:	bb 0f       	add	r27, r27
+ 988:	40 f4       	brcc	.+16     	; 0x99a <__fp_round+0x20>
+ 98a:	bf 2b       	or	r27, r31
+ 98c:	11 f4       	brne	.+4      	; 0x992 <__fp_round+0x18>
+ 98e:	60 ff       	sbrs	r22, 0
+ 990:	04 c0       	rjmp	.+8      	; 0x99a <__fp_round+0x20>
+ 992:	6f 5f       	subi	r22, 0xFF	; 255
+ 994:	7f 4f       	sbci	r23, 0xFF	; 255
+ 996:	8f 4f       	sbci	r24, 0xFF	; 255
+ 998:	9f 4f       	sbci	r25, 0xFF	; 255
+ 99a:	08 95       	ret
+
+0000099c <_exit>:
+ 99c:	f8 94       	cli
+
+0000099e <__stop_program>:
+ 99e:	ff cf       	rjmp	.-2      	; 0x99e <__stop_program>
